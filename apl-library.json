@@ -1,0 +1,20 @@
+{
+  "name": "notifiers",
+  "package": "notifiers",
+  "version": "1.0.0",
+  "title": "مكتبة notifiers — مكتبة notifiers للغة APL للغة APL",
+  "description": "مكتبة notifiers للغة APL. كلمات عربية للغة APL تلف حزمة notifiers.",
+  "entry": "notifiers_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "notifiers"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "notifiers"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-notifiers"
+}
